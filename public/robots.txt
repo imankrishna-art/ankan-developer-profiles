@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imankrishna-art.github.io/ankan-developer-profiles/sitemap.xml

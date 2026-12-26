@@ -80,5 +80,19 @@ netlify deploy --prod --dir=dist
 
 > **SPA Routing Included:** Both `netlify.toml` (`[[redirects]] from = "/*" to = "/index.html" status = 200`) and `public/_redirects` are already configured so refreshing or opening any of the 5 links directly works without 404 errors.
 
+## Google Search Indexing (SEO)
+This site includes:
+- `public/robots.txt` and `public/sitemap.xml` listing all 6 URLs
+- Unique `<title>`, `<meta name="description">`, `<link rel="canonical">`, Open Graph, and Twitter Card tags per route
+- JSON-LD structured data (`Person`, `Organization`, `ItemList`, `ProfilePage`, `BreadcrumbList`)
+- `noindex, follow` on `404.html`
+
+To submit to Google Search:
+1. Open [Google Search Console](https://search.google.com/search-console).
+2. Add a **URL prefix** property: `https://imankrishna-art.github.io/ankan-developer-profiles/`
+3. Verify ownership using the **HTML tag** method (add the `<meta name="google-site-verification" content="..." />` tag to `index.html`, commit, and push).
+4. Under **Sitemaps**, submit: `sitemap.xml`
+5. Use **URL Inspection → Request Indexing** for `/` and each of the 5 profile URLs.
+
 ## Footer
 `© 2026 ANKAN CORPORATION - ANKAN BERA`
